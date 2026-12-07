@@ -175,4 +175,3 @@ Computer Science Student | Developer | Building practical solutions to everyday 
 &#x20; <br/>
 &#x20; Made with ❤️ for Delhi NCR commuters.
 </p>
->>>>>>> d39246bb611b74c80278775ad74434999d6f23c8
