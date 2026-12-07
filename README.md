@@ -1,8 +1,5 @@
 # 🚇 Metro Mitra — Your Journey, Our Reminder.
 
-\<p align="center">   \<strong>Your intelligent Delhi NCR Metro travel companion.\</strong>   \<br/>   Never miss your destination again. Whether you're sleeping, listening to music, or lost in your thoughts, Metro Mitra has your stop covered! \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Platform-Web%20%7C%20PWA-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Platform-Web%20%7C%20PWA-8B5CF6?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Region-Delhi%20NCR-2563EB?style=for-the-badge](https://img.shields.io/badge/Region-Delhi%20NCR-2563EB?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-In%20Development-F59E0B?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-F59E0B?style=for-the-badge)" /> \</p>
 
 ---
 
