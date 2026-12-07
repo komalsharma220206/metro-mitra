@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#4338CA"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="24" y1="96" x2="104" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#bg)"/>
+  <rect x="34" y="24" width="60" height="60" rx="16" fill="#0B1026" stroke="#93C5FD" stroke-width="3"/>
+  <rect x="44" y="34" width="40" height="22" rx="6" fill="#1D4ED8" fill-opacity="0.55" stroke="#60A5FA" stroke-width="2"/>
+  <circle cx="46" cy="70" r="4.5" fill="#38BDF8"/>
+  <circle cx="82" cy="70" r="4.5" fill="#A78BFA"/>
+  <path d="M52 24V18H76V24" stroke="#E0E7FF" stroke-width="3" stroke-linecap="round"/>
+  <path d="M26 102L42 86M102 102L86 86M34 96H94" stroke="url(#rail)" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6351 @@
+{
+  "version": "2026.12.1",
+  "lastVerified": "2026-12-07",
+  "notes": "Verified operational Delhi NCR Metro dataset covering DMRC (9 lines + branches + Phase 4 Pink Ring & Magenta extensions), NMRC Aqua Line, and Rapid Metro Gurugram.",
+  "networks": [
+    {
+      "id": "dmrc",
+      "name": "Delhi Metro Rail Corporation",
+      "shortName": "Delhi Metro",
+      "operator": "DMRC",
+      "region": "Delhi, Ghaziabad, Noida, Faridabad, Gurugram, Bahadurgarh",
+      "website": "https://www.delhimetrorail.com"
+    },
+    {
+      "id": "nmrc",
+      "name": "Noida Metro Rail Corporation",
+      "shortName": "Noida Metro",
+      "operator": "NMRC",
+      "region": "Noida & Greater Noida",
+      "website": "https://www.nmrcnoida.com"
+    },
+    {
+      "id": "rmgl",
+      "name": "Rapid Metro Gurugram",
+      "shortName": "Rapid Metro",
+      "operator": "DMRC / HMRTC",
+      "region": "Gurugram (Cyber City & Golf Course Road)",
+      "website": "https://www.delhimetrorail.com"
+    }
+  ],
+  "lines": [
+    {
+      "id": "red",
+      "networkId": "dmrc",
+      "code": "L1",
+      "name": "Red Line",
+      "colorName": "Red",
+      "colorHex": "#EF4444",
+      "textColorHex": "#FFFFFF",
+      "avgSpeedKmh": 33,
+      "isExpress": false,
+      "notes": "Shaheed Sthal (New Bus Adda) to Rithala"
+    },
+    {
+      "id": "yellow",
+      "networkId": "dmrc",
+      "code": "L2",
+      "name": "Yellow Line",
+      "colorName": "Yellow",
+      "colorHex": "#EAB308",
+      "textColorHex": "#111827",
+      "avgSpeedKmh": 34,
+      "isExpress": false,
+      "notes": "Samaypur Badli to Millennium City Centre Gurugram"
+    },
+    {
+      "id": "blue",
+      "networkId": "dmrc",
+      "code": "L3/L4",
+      "name": "Blue Line",
+      "colorName": "Blue",
+      "colorHex": "#2563EB",
+      "textColorHex": "#FFFFFF",
+      "avgSpeedKmh": 33,
+      "isExpress": false,
+      "notes": "Dwarka Sector 21 to Noida Electronic City & Yamuna Bank–Vaishali branch"
+    },
+    {
+      "id": "green",
+      "networkId": "dmrc",
+      "code": "L5",
+      "name": "Green Line",
+      "colorName": "Green",
+      "colorHex": "#16A34A",
+      "textColorHex": "#FFFFFF",
+      "avgSpeedKmh": 33,
+      "isExpress": false,
+      "notes": "Inderlok / Kirti Nagar to Brigadier Hoshiar Singh (Bahadurgarh)"
+    },
+    {
+      "id": "violet",
+      "networkId": "dmrc",
+      "code": "L6",
+      "name": "Violet Line",
+      "colorName": "Violet",
+      "colorHex": "#7C3AED",
+      "textColorHex": "#FFFFFF",
+      "avgSpeedKmh": 34,
+      "isExpress": false,
+      "notes": "Kashmere Gate to Raja Nahar Singh (Ballabhgarh)"
+    },
+    {
+      "id": "pink",
+      "networkId": "dmrc",
+      "code": "L7",
+      "name": "Pink Line",
+      "colorName": "Pink",
+      "colorHex": "#EC4899",
+      "textColorHex": "#FFFFFF",
+      "avgSpeedKmh": 33,
+      "isExpress": false,
+      "notes": "Circular Ring Line (Majlis Park–Maujpur-Babarpur) & Shiv Vihar spur"
+    },
+    {
+      "id": "magenta",
+      "networkId": "dmrc",
+      "code": "L8",
+      "name": "Magenta Line",
+      "colorName": "Magenta",
+      "colorHex": "#C026D3",
+      "textColorHex": "#FFFFFF",
+      "avgSpeedKmh": 35,
+      "isExpress": false,
+      "notes": "Krishna Park Ext.–Botanical Garden main corridor & Majlis Park–Deepali Chowk Phase-4 section"
+    },
+    {
+      "id": "grey",
+      "networkId": "dmrc",
+      "code": "L9",
+      "name": "Grey Line",
+      "colorName": "Grey",
+      "colorHex": "#64748B",
+      "textColorHex": "#FFFFFF",
+      "avgSpeedKmh": 31,
+      "isExpress": false,
+      "notes": "Dwarka to Dhansa Bus Stand"
+    },
+    {
+      "id": "airport",
+      "networkId": "dmrc",
+      "code": "AEL",
+      "name": "Airport Express Line",
+      "colorName": "Orange",
+      "colorHex": "#F97316",
+      "textColorHex": "#FFFFFF",
+      "avgSpeedKmh": 72,
+      "isExpress": true,
+      "notes": "New Delhi to Yashobhoomi Dwarka Sector 25"
+    },
+    {
+      "id": "aqua",
+      "networkId": "nmrc",
+      "code": "AQ",
+      "name": "Aqua Line",
+      "colorName": "Aqua",
+      "colorHex": "#06B6D4",
+      "textColorHex": "#082F49",
+      "avgSpeedKmh": 32,
+      "isExpress": false,
+      "notes": "Noida Sector 51 to Depot Station (Greater Noida)"
+    },
+    {
+      "id": "rapid",
+      "networkId": "rmgl",
+      "code": "RM",
+      "name": "Rapid Metro Gurugram",
+      "colorName": "Teal",
+      "colorHex": "#0EA5E9",
+      "textColorHex": "#FFFFFF",
+      "avgSpeedKmh": 28,
+      "isExpress": false,
+      "notes": "Sector 55-56 to Sikanderpur & Cyber City Loop"
+    }
+  ],
+  "stations": [
+    {
+      "id": "shaheed-sthal-new-bus-adda",
+      "name": "Shaheed Sthal (New Bus Adda)",
+      "isUnderground": false,
+      "city": "Ghaziabad",
+      "aliases": [
+        "New Bus Adda"
+      ],
+      "latitude": 28.670621,
+      "longitude": 77.415453
+    },
+    {
+      "id": "hindon-river",
+      "name": "Hindon River",
+      "isUnderground": false,
+      "city": "Ghaziabad",
+      "aliases": [],
+      "latitude": 28.673415,
+      "longitude": 77.40637
+    },
+    {
+      "id": "arthala",
+      "name": "Arthala",
+      "isUnderground": false,
+      "city": "Ghaziabad",
+      "aliases": [],
+      "latitude": 28.676927,
+      "longitude": 77.391773
+    },
+    {
+      "id": "mohan-nagar",
+      "name": "Mohan Nagar",
+      "isUnderground": false,
+      "city": "Ghaziabad",
+      "aliases": [],
+      "latitude": 28.67848,
+      "longitude": 77.383933
+    },
+    {
+      "id": "shyam-park",
+      "name": "Shyam Park",
+      "isUnderground": false,
+      "city": "Ghaziabad",
+      "aliases": [],
+      "latitude": 28.678231,
+      "longitude": 77.370902
+    },
+    {
+      "id": "major-mohit-sharma-rajendra-nagar",
+      "name": "Major Mohit Sharma Rajendra Nagar",
+      "isUnderground": false,
+      "city": "Ghaziabad",
+      "aliases": [
+        "Rajendra Nagar"
+      ],
+      "latitude": 28.677631,
+      "longitude": 77.358265
+    },
+    {
+      "id": "raj-bagh",
+      "name": "Raj Bagh",
+      "isUnderground": false,
+      "city": "Ghaziabad",
+      "aliases": [],
+      "latitude": 28.677031,
+      "longitude": 77.346578
+    },
+    {
+      "id": "shaheed-nagar",
+      "name": "Shaheed Nagar",
+      "isUnderground": false,
+      "city": "Ghaziabad",
+      "aliases": [],
+      "latitude": 28.676632,
+      "longitude": 77.333759
+    },
+    {
+      "id": "dilshad-garden",
+      "name": "Dilshad Garden",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.675892,
+      "longitude": 77.321486
+    },
+    {
+      "id": "jhilmil",
+      "name": "Jhilmil",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.675663,
+      "longitude": 77.312488
+    },
+    {
+      "id": "mansarovar-park",
+      "name": "Mansarovar Park",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.675406,
+      "longitude": 77.301554
+    },
+    {
+      "id": "shahdara",
+      "name": "Shahdara",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.673476,
+      "longitude": 77.289923
+    },
+    {
+      "id": "welcome",
+      "name": "Welcome",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.67205,
+      "longitude": 77.277934
+    },
+    {
+      "id": "seelampur",
+      "name": "Seelampur",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.669824,
+      "longitude": 77.266738
+    },
+    {
+      "id": "shastri-park",
+      "name": "Shastri Park",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.668204,
+      "longitude": 77.250098
+    },
+    {
+      "id": "kashmere-gate",
+      "name": "Kashmere Gate",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.667489,
+      "longitude": 77.228045
+    },
+    {
+      "id": "tis-hazari",
+      "name": "Tis Hazari",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.667216,
+      "longitude": 77.216517
+    },
+    {
+      "id": "pul-bangash",
+      "name": "Pul Bangash",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.666957,
+      "longitude": 77.207679
+    },
+    {
+      "id": "pratap-nagar",
+      "name": "Pratap Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.666698,
+      "longitude": 77.198841
+    },
+    {
+      "id": "shastri-nagar",
+      "name": "Shastri Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.670134,
+      "longitude": 77.181785
+    },
+    {
+      "id": "inderlok",
+      "name": "Inderlok",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.673445,
+      "longitude": 77.170337
+    },
+    {
+      "id": "kanhaiya-nagar",
+      "name": "Kanhaiya Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.682437,
+      "longitude": 77.164761
+    },
+    {
+      "id": "keshav-puram",
+      "name": "Keshav Puram",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.688903,
+      "longitude": 77.161784
+    },
+    {
+      "id": "netaji-subhash-place",
+      "name": "Netaji Subhash Place",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "NSP"
+      ],
+      "latitude": 28.695886,
+      "longitude": 77.15245
+    },
+    {
+      "id": "kohat-enclave",
+      "name": "Kohat Enclave",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.698004,
+      "longitude": 77.140835
+    },
+    {
+      "id": "madhuban-chowk",
+      "name": "Madhuban Chowk",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [
+        "Pitampura"
+      ],
+      "latitude": 28.703151,
+      "longitude": 77.132397
+    },
+    {
+      "id": "rohini-east",
+      "name": "Rohini East",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.70906,
+      "longitude": 77.123941
+    },
+    {
+      "id": "rohini-west",
+      "name": "Rohini West",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.71497,
+      "longitude": 77.115485
+    },
+    {
+      "id": "rithala",
+      "name": "Rithala",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.720879,
+      "longitude": 77.107029
+    },
+    {
+      "id": "samaypur-badli",
+      "name": "Samaypur Badli",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.745043,
+      "longitude": 77.137672
+    },
+    {
+      "id": "rohini-sector-18-19",
+      "name": "Rohini Sector 18, 19",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.738318,
+      "longitude": 77.139875
+    },
+    {
+      "id": "haiderpur-badli-mor",
+      "name": "Haiderpur Badli Mor",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.7302,
+      "longitude": 77.1494
+    },
+    {
+      "id": "jahangirpuri",
+      "name": "Jahangirpuri",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.725828,
+      "longitude": 77.162787
+    },
+    {
+      "id": "adarsh-nagar",
+      "name": "Adarsh Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.716535,
+      "longitude": 77.170452
+    },
+    {
+      "id": "azadpur",
+      "name": "Azadpur",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.707273,
+      "longitude": 77.179974
+    },
+    {
+      "id": "model-town",
+      "name": "Model Town",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.702822,
+      "longitude": 77.193868
+    },
+    {
+      "id": "guru-tegh-bahadur-nagar",
+      "name": "Guru Tegh Bahadur Nagar",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "GTB Nagar"
+      ],
+      "latitude": 28.698206,
+      "longitude": 77.207011
+    },
+    {
+      "id": "vishwavidyalaya",
+      "name": "Vishwavidyalaya",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "Delhi University",
+        "DU"
+      ],
+      "latitude": 28.693032,
+      "longitude": 77.214395
+    },
+    {
+      "id": "vidhan-sabha",
+      "name": "Vidhan Sabha",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.687858,
+      "longitude": 77.221779
+    },
+    {
+      "id": "civil-lines",
+      "name": "Civil Lines",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.676921,
+      "longitude": 77.224998
+    },
+    {
+      "id": "chandni-chowk",
+      "name": "Chandni Chowk",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.657838,
+      "longitude": 77.230169
+    },
+    {
+      "id": "chawri-bazar",
+      "name": "Chawri Bazar",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.649564,
+      "longitude": 77.226226
+    },
+    {
+      "id": "new-delhi",
+      "name": "New Delhi",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "NDLS"
+      ],
+      "latitude": 28.642229,
+      "longitude": 77.221538
+    },
+    {
+      "id": "rajiv-chowk",
+      "name": "Rajiv Chowk",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "Connaught Place",
+        "CP"
+      ],
+      "latitude": 28.632846,
+      "longitude": 77.219639
+    },
+    {
+      "id": "patel-chowk",
+      "name": "Patel Chowk",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.623235,
+      "longitude": 77.211785
+    },
+    {
+      "id": "central-secretariat",
+      "name": "Central Secretariat",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.615042,
+      "longitude": 77.211785
+    },
+    {
+      "id": "udyog-bhawan",
+      "name": "Udyog Bhawan",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.60635,
+      "longitude": 77.21148
+    },
+    {
+      "id": "lok-kalyan-marg",
+      "name": "Lok Kalyan Marg",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "Race Course"
+      ],
+      "latitude": 28.597658,
+      "longitude": 77.211176
+    },
+    {
+      "id": "jor-bagh",
+      "name": "Jor Bagh",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.58608,
+      "longitude": 77.212037
+    },
+    {
+      "id": "dilli-haat-ina",
+      "name": "Dilli Haat - INA",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "INA"
+      ],
+      "latitude": 28.575224,
+      "longitude": 77.207311
+    },
+    {
+      "id": "aiims",
+      "name": "AIIMS",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.566896,
+      "longitude": 77.208043
+    },
+    {
+      "id": "green-park",
+      "name": "Green Park",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.558038,
+      "longitude": 77.207026
+    },
+    {
+      "id": "hauz-khas",
+      "name": "Hauz Khas",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.543444,
+      "longitude": 77.206344
+    },
+    {
+      "id": "malviya-nagar",
+      "name": "Malviya Nagar",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.528686,
+      "longitude": 77.203292
+    },
+    {
+      "id": "saket",
+      "name": "Saket",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.520492,
+      "longitude": 77.201535
+    },
+    {
+      "id": "qutab-minar",
+      "name": "Qutab Minar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.512951,
+      "longitude": 77.186319
+    },
+    {
+      "id": "chhatarpur",
+      "name": "Chhatarpur",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.506552,
+      "longitude": 77.174926
+    },
+    {
+      "id": "sultanpur",
+      "name": "Sultanpur",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.499189,
+      "longitude": 77.161389
+    },
+    {
+      "id": "ghitorni",
+      "name": "Ghitorni",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.493785,
+      "longitude": 77.14915
+    },
+    {
+      "id": "arjan-garh",
+      "name": "Arjan Garh",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.480833,
+      "longitude": 77.125833
+    },
+    {
+      "id": "guru-dronacharya",
+      "name": "Guru Dronacharya",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [],
+      "latitude": 28.481944,
+      "longitude": 77.1025
+    },
+    {
+      "id": "sikanderpur",
+      "name": "Sikanderpur",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [],
+      "latitude": 28.481389,
+      "longitude": 77.093056
+    },
+    {
+      "id": "mg-road",
+      "name": "MG Road",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [],
+      "latitude": 28.479556,
+      "longitude": 77.079952
+    },
+    {
+      "id": "iffco-chowk",
+      "name": "IFFCO Chowk",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [],
+      "latitude": 28.472089,
+      "longitude": 77.072554
+    },
+    {
+      "id": "millennium-city-centre-gurugram",
+      "name": "Millennium City Centre Gurugram",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [
+        "HUDA City Centre"
+      ],
+      "latitude": 28.4593,
+      "longitude": 77.0727
+    },
+    {
+      "id": "dwarka-sector-21",
+      "name": "Dwarka Sector 21",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.552349,
+      "longitude": 77.058065
+    },
+    {
+      "id": "dwarka-sector-8",
+      "name": "Dwarka Sector 8",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.56562,
+      "longitude": 77.06703
+    },
+    {
+      "id": "dwarka-sector-9",
+      "name": "Dwarka Sector 9",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.574311,
+      "longitude": 77.065245
+    },
+    {
+      "id": "dwarka-sector-10",
+      "name": "Dwarka Sector 10",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.581099,
+      "longitude": 77.057422
+    },
+    {
+      "id": "dwarka-sector-11",
+      "name": "Dwarka Sector 11",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.5865,
+      "longitude": 77.049426
+    },
+    {
+      "id": "dwarka-sector-12",
+      "name": "Dwarka Sector 12",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.592303,
+      "longitude": 77.040682
+    },
+    {
+      "id": "dwarka-sector-13",
+      "name": "Dwarka Sector 13",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.597124,
+      "longitude": 77.033374
+    },
+    {
+      "id": "dwarka-sector-14",
+      "name": "Dwarka Sector 14",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.60226,
+      "longitude": 77.025951
+    },
+    {
+      "id": "dwarka",
+      "name": "Dwarka",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.614966,
+      "longitude": 77.022808
+    },
+    {
+      "id": "dwarka-mor",
+      "name": "Dwarka Mor",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.619299,
+      "longitude": 77.03344
+    },
+    {
+      "id": "nawada",
+      "name": "Nawada",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.620222,
+      "longitude": 77.045089
+    },
+    {
+      "id": "uttam-nagar-west",
+      "name": "Uttam Nagar West",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.621728,
+      "longitude": 77.055698
+    },
+    {
+      "id": "uttam-nagar-east",
+      "name": "Uttam Nagar East",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.624786,
+      "longitude": 77.065207
+    },
+    {
+      "id": "janakpuri-west",
+      "name": "Janakpuri West",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.62954,
+      "longitude": 77.078243
+    },
+    {
+      "id": "janakpuri-east",
+      "name": "Janakpuri East",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.633013,
+      "longitude": 77.086593
+    },
+    {
+      "id": "tilak-nagar",
+      "name": "Tilak Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.636645,
+      "longitude": 77.096364
+    },
+    {
+      "id": "subhash-nagar",
+      "name": "Subhash Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.640431,
+      "longitude": 77.104905
+    },
+    {
+      "id": "tagore-garden",
+      "name": "Tagore Garden",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.643688,
+      "longitude": 77.112914
+    },
+    {
+      "id": "rajouri-garden",
+      "name": "Rajouri Garden",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.649004,
+      "longitude": 77.122634
+    },
+    {
+      "id": "ramesh-nagar",
+      "name": "Ramesh Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.652972,
+      "longitude": 77.131507
+    },
+    {
+      "id": "moti-nagar",
+      "name": "Moti Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.658131,
+      "longitude": 77.142563
+    },
+    {
+      "id": "kirti-nagar",
+      "name": "Kirti Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.6551,
+      "longitude": 77.151473
+    },
+    {
+      "id": "shadipur",
+      "name": "Shadipur",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.651655,
+      "longitude": 77.158249
+    },
+    {
+      "id": "patel-nagar",
+      "name": "Patel Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.645049,
+      "longitude": 77.169251
+    },
+    {
+      "id": "rajendra-place",
+      "name": "Rajendra Place",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.642241,
+      "longitude": 77.178263
+    },
+    {
+      "id": "karol-bagh",
+      "name": "Karol Bagh",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.643877,
+      "longitude": 77.188541
+    },
+    {
+      "id": "jhandewalan",
+      "name": "Jhandewalan",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.644399,
+      "longitude": 77.199812
+    },
+    {
+      "id": "ramakrishna-ashram-marg",
+      "name": "Ramakrishna Ashram Marg",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [
+        "RK Ashram Marg"
+      ],
+      "latitude": 28.639268,
+      "longitude": 77.208502
+    },
+    {
+      "id": "barakhamba-road",
+      "name": "Barakhamba Road",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.62998,
+      "longitude": 77.224526
+    },
+    {
+      "id": "mandi-house",
+      "name": "Mandi House",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.625816,
+      "longitude": 77.234724
+    },
+    {
+      "id": "supreme-court",
+      "name": "Supreme Court",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [
+        "Pragati Maidan"
+      ],
+      "latitude": 28.62349,
+      "longitude": 77.242523
+    },
+    {
+      "id": "indraprastha",
+      "name": "Indraprastha",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.620504,
+      "longitude": 77.249991
+    },
+    {
+      "id": "yamuna-bank",
+      "name": "Yamuna Bank",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.62328,
+      "longitude": 77.26793
+    },
+    {
+      "id": "akshardham",
+      "name": "Akshardham",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.617911,
+      "longitude": 77.279415
+    },
+    {
+      "id": "mayur-vihar-i",
+      "name": "Mayur Vihar-I",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.604134,
+      "longitude": 77.289526
+    },
+    {
+      "id": "mayur-vihar-extension",
+      "name": "Mayur Vihar Extension",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.594211,
+      "longitude": 77.294664
+    },
+    {
+      "id": "new-ashok-nagar",
+      "name": "New Ashok Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.58916,
+      "longitude": 77.302067
+    },
+    {
+      "id": "noida-sector-15",
+      "name": "Noida Sector 15",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.585156,
+      "longitude": 77.31158
+    },
+    {
+      "id": "noida-sector-16",
+      "name": "Noida Sector 16",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.578395,
+      "longitude": 77.317635
+    },
+    {
+      "id": "noida-sector-18",
+      "name": "Noida Sector 18",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.570813,
+      "longitude": 77.326116
+    },
+    {
+      "id": "botanical-garden",
+      "name": "Botanical Garden",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.564208,
+      "longitude": 77.334781
+    },
+    {
+      "id": "noida-golf-course",
+      "name": "Noida Golf Course",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.569454,
+      "longitude": 77.34544
+    },
+    {
+      "id": "noida-city-centre",
+      "name": "Noida City Centre",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.5747,
+      "longitude": 77.3561
+    },
+    {
+      "id": "noida-sector-34",
+      "name": "Noida Sector 34",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.580199,
+      "longitude": 77.363441
+    },
+    {
+      "id": "noida-sector-52",
+      "name": "Noida Sector 52",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.5867,
+      "longitude": 77.372839
+    },
+    {
+      "id": "noida-sector-61",
+      "name": "Noida Sector 61",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.597631,
+      "longitude": 77.372299
+    },
+    {
+      "id": "noida-sector-59",
+      "name": "Noida Sector 59",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.606493,
+      "longitude": 77.372726
+    },
+    {
+      "id": "noida-sector-62",
+      "name": "Noida Sector 62",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.616995,
+      "longitude": 77.37361
+    },
+    {
+      "id": "noida-electronic-city",
+      "name": "Noida Electronic City",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.627941,
+      "longitude": 77.37493
+    },
+    {
+      "id": "laxmi-nagar",
+      "name": "Laxmi Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.630596,
+      "longitude": 77.277603
+    },
+    {
+      "id": "nirman-vihar",
+      "name": "Nirman Vihar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.636531,
+      "longitude": 77.286804
+    },
+    {
+      "id": "preet-vihar",
+      "name": "Preet Vihar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.641466,
+      "longitude": 77.295143
+    },
+    {
+      "id": "karkarduma",
+      "name": "Karkarduma",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.648539,
+      "longitude": 77.30556
+    },
+    {
+      "id": "anand-vihar",
+      "name": "Anand Vihar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [
+        "Anand Vihar ISBT"
+      ],
+      "latitude": 28.646886,
+      "longitude": 77.315878
+    },
+    {
+      "id": "kaushambi",
+      "name": "Kaushambi",
+      "isUnderground": false,
+      "city": "Ghaziabad",
+      "aliases": [],
+      "latitude": 28.645523,
+      "longitude": 77.324297
+    },
+    {
+      "id": "vaishali",
+      "name": "Vaishali",
+      "isUnderground": false,
+      "city": "Ghaziabad",
+      "aliases": [],
+      "latitude": 28.649947,
+      "longitude": 77.339711
+    },
+    {
+      "id": "ashok-park-main",
+      "name": "Ashok Park Main",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.671603,
+      "longitude": 77.155011
+    },
+    {
+      "id": "punjabi-bagh-west",
+      "name": "Punjabi Bagh West",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.672826,
+      "longitude": 77.139256
+    },
+    {
+      "id": "shivaji-park",
+      "name": "Shivaji Park",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.674944,
+      "longitude": 77.130347
+    },
+    {
+      "id": "madipur",
+      "name": "Madipur",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.676361,
+      "longitude": 77.119561
+    },
+    {
+      "id": "paschim-vihar-east",
+      "name": "Paschim Vihar East",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.677327,
+      "longitude": 77.112436
+    },
+    {
+      "id": "paschim-vihar-west",
+      "name": "Paschim Vihar West",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.678589,
+      "longitude": 77.102106
+    },
+    {
+      "id": "peeragarhi",
+      "name": "Peeragarhi",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.679703,
+      "longitude": 77.09255
+    },
+    {
+      "id": "udyog-nagar",
+      "name": "Udyog Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.680994,
+      "longitude": 77.080775
+    },
+    {
+      "id": "maharaja-surajmal-stadium",
+      "name": "Maharaja Surajmal Stadium",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.681792,
+      "longitude": 77.073953
+    },
+    {
+      "id": "nangloi",
+      "name": "Nangloi",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.682356,
+      "longitude": 77.064675
+    },
+    {
+      "id": "nangloi-railway-station",
+      "name": "Nangloi Railway Station",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.682106,
+      "longitude": 77.056083
+    },
+    {
+      "id": "rajdhani-park",
+      "name": "Rajdhani Park",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.6822,
+      "longitude": 77.043844
+    },
+    {
+      "id": "mundka",
+      "name": "Mundka",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.682442,
+      "longitude": 77.030219
+    },
+    {
+      "id": "mundka-industrial-area",
+      "name": "Mundka Industrial Area",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [
+        "MIA"
+      ],
+      "latitude": 28.68341,
+      "longitude": 77.017363
+    },
+    {
+      "id": "ghevra",
+      "name": "Ghevra",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.685289,
+      "longitude": 76.995773
+    },
+    {
+      "id": "tikri-kalan",
+      "name": "Tikri Kalan",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.686854,
+      "longitude": 76.977336
+    },
+    {
+      "id": "tikri-border",
+      "name": "Tikri Border",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.688033,
+      "longitude": 76.964051
+    },
+    {
+      "id": "pandit-shree-ram-sharma",
+      "name": "Pandit Shree Ram Sharma",
+      "isUnderground": false,
+      "city": "Bahadurgarh",
+      "aliases": [
+        "Modern Industrial Estate"
+      ],
+      "latitude": 28.689242,
+      "longitude": 76.951458
+    },
+    {
+      "id": "bahadurgarh-city",
+      "name": "Bahadurgarh City",
+      "isUnderground": false,
+      "city": "Bahadurgarh",
+      "aliases": [],
+      "latitude": 28.690724,
+      "longitude": 76.935098
+    },
+    {
+      "id": "brigadier-hoshiar-singh",
+      "name": "Brigadier Hoshiar Singh",
+      "isUnderground": false,
+      "city": "Bahadurgarh",
+      "aliases": [
+        "Brigadier Hoshiyar Singh"
+      ],
+      "latitude": 28.697339,
+      "longitude": 76.919244
+    },
+    {
+      "id": "satguru-ram-singh-marg",
+      "name": "Satguru Ram Singh Marg",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.662048,
+      "longitude": 77.157644
+    },
+    {
+      "id": "lal-quila",
+      "name": "Lal Quila",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "Red Fort"
+      ],
+      "latitude": 28.658823,
+      "longitude": 77.232812
+    },
+    {
+      "id": "jama-masjid",
+      "name": "Jama Masjid",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.650157,
+      "longitude": 77.23758
+    },
+    {
+      "id": "delhi-gate",
+      "name": "Delhi Gate",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.640072,
+      "longitude": 77.24038
+    },
+    {
+      "id": "ito",
+      "name": "ITO",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.629371,
+      "longitude": 77.24132
+    },
+    {
+      "id": "janpath",
+      "name": "Janpath",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.625059,
+      "longitude": 77.219184
+    },
+    {
+      "id": "khan-market",
+      "name": "Khan Market",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.60246,
+      "longitude": 77.227883
+    },
+    {
+      "id": "jawaharlal-nehru-stadium",
+      "name": "Jawaharlal Nehru Stadium",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "JLN Stadium"
+      ],
+      "latitude": 28.590381,
+      "longitude": 77.233049
+    },
+    {
+      "id": "jangpura",
+      "name": "Jangpura",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.58331,
+      "longitude": 77.239659
+    },
+    {
+      "id": "lajpat-nagar",
+      "name": "Lajpat Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.570566,
+      "longitude": 77.23646
+    },
+    {
+      "id": "moolchand",
+      "name": "Moolchand",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.563985,
+      "longitude": 77.234245
+    },
+    {
+      "id": "kailash-colony",
+      "name": "Kailash Colony",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.555388,
+      "longitude": 77.241954
+    },
+    {
+      "id": "nehru-place",
+      "name": "Nehru Place",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.551403,
+      "longitude": 77.251766
+    },
+    {
+      "id": "kalkaji-mandir",
+      "name": "Kalkaji Mandir",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.54921,
+      "longitude": 77.25904
+    },
+    {
+      "id": "govind-puri",
+      "name": "Govind Puri",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.544606,
+      "longitude": 77.264286
+    },
+    {
+      "id": "harkesh-nagar-okhla",
+      "name": "Harkesh Nagar Okhla",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.54292,
+      "longitude": 77.27514
+    },
+    {
+      "id": "jasola-apollo",
+      "name": "Jasola Apollo",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.53813,
+      "longitude": 77.283258
+    },
+    {
+      "id": "sarita-vihar",
+      "name": "Sarita Vihar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.528588,
+      "longitude": 77.288395
+    },
+    {
+      "id": "mohan-estate",
+      "name": "Mohan Estate",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.519622,
+      "longitude": 77.294627
+    },
+    {
+      "id": "tughlakabad-station",
+      "name": "Tughlakabad Station",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [
+        "Tughlakabad"
+      ],
+      "latitude": 28.502566,
+      "longitude": 77.299398
+    },
+    {
+      "id": "badarpur-border",
+      "name": "Badarpur Border",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.49358,
+      "longitude": 77.30306
+    },
+    {
+      "id": "sarai",
+      "name": "Sarai",
+      "isUnderground": false,
+      "city": "Faridabad",
+      "aliases": [],
+      "latitude": 28.477682,
+      "longitude": 77.305003
+    },
+    {
+      "id": "nhpc-chowk",
+      "name": "NHPC Chowk",
+      "isUnderground": false,
+      "city": "Faridabad",
+      "aliases": [],
+      "latitude": 28.45766,
+      "longitude": 77.307422
+    },
+    {
+      "id": "mewla-maharajpur",
+      "name": "Mewla Maharajpur",
+      "isUnderground": false,
+      "city": "Faridabad",
+      "aliases": [],
+      "latitude": 28.448495,
+      "longitude": 77.30813
+    },
+    {
+      "id": "sector-28-faridabad",
+      "name": "Sector 28 Faridabad",
+      "isUnderground": false,
+      "city": "Faridabad",
+      "aliases": [],
+      "latitude": 28.435637,
+      "longitude": 77.309204
+    },
+    {
+      "id": "badkal-mor",
+      "name": "Badkal Mor",
+      "isUnderground": false,
+      "city": "Faridabad",
+      "aliases": [],
+      "latitude": 28.422778,
+      "longitude": 77.310278
+    },
+    {
+      "id": "old-faridabad",
+      "name": "Old Faridabad",
+      "isUnderground": false,
+      "city": "Faridabad",
+      "aliases": [],
+      "latitude": 28.410833,
+      "longitude": 77.311389
+    },
+    {
+      "id": "neelam-chowk-ajronda",
+      "name": "Neelam Chowk Ajronda",
+      "isUnderground": false,
+      "city": "Faridabad",
+      "aliases": [],
+      "latitude": 28.3978,
+      "longitude": 77.3124
+    },
+    {
+      "id": "bata-chowk",
+      "name": "Bata Chowk",
+      "isUnderground": false,
+      "city": "Faridabad",
+      "aliases": [],
+      "latitude": 28.386052,
+      "longitude": 77.313441
+    },
+    {
+      "id": "escorts-mujesar",
+      "name": "Escorts Mujesar",
+      "isUnderground": false,
+      "city": "Faridabad",
+      "aliases": [],
+      "latitude": 28.370081,
+      "longitude": 77.314954
+    },
+    {
+      "id": "sant-surdas-sihi",
+      "name": "Sant Surdas - Sihi",
+      "isUnderground": false,
+      "city": "Faridabad",
+      "aliases": [
+        "NCB Colony"
+      ],
+      "latitude": 28.354673,
+      "longitude": 77.316218
+    },
+    {
+      "id": "raja-nahar-singh",
+      "name": "Raja Nahar Singh",
+      "isUnderground": false,
+      "city": "Faridabad",
+      "aliases": [
+        "Ballabhgarh"
+      ],
+      "latitude": 28.339801,
+      "longitude": 77.316446
+    },
+    {
+      "id": "majlis-park",
+      "name": "Majlis Park",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.724167,
+      "longitude": 77.182
+    },
+    {
+      "id": "shalimar-bagh",
+      "name": "Shalimar Bagh",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.701819,
+      "longitude": 77.165191
+    },
+    {
+      "id": "shakurpur",
+      "name": "Shakurpur",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.685779,
+      "longitude": 77.149626
+    },
+    {
+      "id": "esi-basaidarapur",
+      "name": "ESI - Basaidarapur",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [
+        "ESI Hospital"
+      ],
+      "latitude": 28.658271,
+      "longitude": 77.127391
+    },
+    {
+      "id": "mayapuri",
+      "name": "Mayapuri",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.637099,
+      "longitude": 77.129741
+    },
+    {
+      "id": "naraina-vihar",
+      "name": "Naraina Vihar",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.624125,
+      "longitude": 77.136488
+    },
+    {
+      "id": "delhi-cantt",
+      "name": "Delhi Cantt",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.606783,
+      "longitude": 77.152982
+    },
+    {
+      "id": "durgabai-deshmukh-south-campus",
+      "name": "Durgabai Deshmukh South Campus",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [
+        "South Campus"
+      ],
+      "latitude": 28.589441,
+      "longitude": 77.169475
+    },
+    {
+      "id": "sir-vishweshwaraiah-moti-bagh",
+      "name": "Sir Vishweshwaraiah Moti Bagh",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [
+        "Moti Bagh"
+      ],
+      "latitude": 28.578504,
+      "longitude": 77.175726
+    },
+    {
+      "id": "bhikaji-cama-place",
+      "name": "Bhikaji Cama Place",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.570211,
+      "longitude": 77.187888
+    },
+    {
+      "id": "sarojini-nagar",
+      "name": "Sarojini Nagar",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.575807,
+      "longitude": 77.198571
+    },
+    {
+      "id": "south-extension",
+      "name": "South Extension",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.568611,
+      "longitude": 77.220265
+    },
+    {
+      "id": "vinobapuri",
+      "name": "Vinobapuri",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.565944,
+      "longitude": 77.250502
+    },
+    {
+      "id": "ashram",
+      "name": "Ashram",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.572208,
+      "longitude": 77.258475
+    },
+    {
+      "id": "sarai-kale-khan-nizamuddin",
+      "name": "Sarai Kale Khan - Nizamuddin",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "Hazrat Nizamuddin"
+      ],
+      "latitude": 28.589356,
+      "longitude": 77.257128
+    },
+    {
+      "id": "mayur-vihar-pocket-i",
+      "name": "Mayur Vihar Pocket I",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.608906,
+      "longitude": 77.299187
+    },
+    {
+      "id": "trilokpuri-sanjay-lake",
+      "name": "Trilokpuri Sanjay Lake",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.613678,
+      "longitude": 77.308849
+    },
+    {
+      "id": "east-vinod-nagar-mayur-vihar-ii",
+      "name": "East Vinod Nagar - Mayur Vihar-II",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [
+        "Vinod Nagar East"
+      ],
+      "latitude": 28.620039,
+      "longitude": 77.305266
+    },
+    {
+      "id": "mandawali-west-vinod-nagar",
+      "name": "Mandawali - West Vinod Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.625968,
+      "longitude": 77.308083
+    },
+    {
+      "id": "ip-extension",
+      "name": "IP Extension",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.631898,
+      "longitude": 77.3109
+    },
+    {
+      "id": "karkarduma-court",
+      "name": "Karkarduma Court",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.653685,
+      "longitude": 77.295787
+    },
+    {
+      "id": "krishna-nagar",
+      "name": "Krishna Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.657855,
+      "longitude": 77.290276
+    },
+    {
+      "id": "east-azad-nagar",
+      "name": "East Azad Nagar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.664722,
+      "longitude": 77.285
+    },
+    {
+      "id": "jaffrabad",
+      "name": "Jaffrabad",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.682759,
+      "longitude": 77.274748
+    },
+    {
+      "id": "maujpur-babarpur",
+      "name": "Maujpur - Babarpur",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [
+        "Maujpur"
+      ],
+      "latitude": 28.692073,
+      "longitude": 77.279585
+    },
+    {
+      "id": "yamuna-vihar",
+      "name": "Yamuna Vihar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.7003,
+      "longitude": 77.2749
+    },
+    {
+      "id": "bhajanpura",
+      "name": "Bhajanpura",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.7034,
+      "longitude": 77.2662
+    },
+    {
+      "id": "khajuri-khas",
+      "name": "Khajuri Khas",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.7118,
+      "longitude": 77.2564
+    },
+    {
+      "id": "nanaksar-sonia-vihar",
+      "name": "Nanaksar - Sonia Vihar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [
+        "Sonia Vihar"
+      ],
+      "latitude": 28.7155,
+      "longitude": 77.2465
+    },
+    {
+      "id": "jagatpur-wazirabad",
+      "name": "Jagatpur - Wazirabad",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.721133,
+      "longitude": 77.224005
+    },
+    {
+      "id": "jharoda-majra",
+      "name": "Jharoda Majra",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.7351,
+      "longitude": 77.2116
+    },
+    {
+      "id": "burari",
+      "name": "Burari",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.7495,
+      "longitude": 77.1945
+    },
+    {
+      "id": "gokulpuri",
+      "name": "Gokulpuri",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.7025,
+      "longitude": 77.286111
+    },
+    {
+      "id": "johri-enclave",
+      "name": "Johri Enclave",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.713167,
+      "longitude": 77.290107
+    },
+    {
+      "id": "shiv-vihar",
+      "name": "Shiv Vihar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.721612,
+      "longitude": 77.289494
+    },
+    {
+      "id": "krishna-park-extension",
+      "name": "Krishna Park Extension",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.6365,
+      "longitude": 77.0725
+    },
+    {
+      "id": "dabri-mor-janakpuri-south",
+      "name": "Dabri Mor - Janakpuri South",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "Dabri Mor"
+      ],
+      "latitude": 28.615906,
+      "longitude": 77.085257
+    },
+    {
+      "id": "dashrath-puri",
+      "name": "Dashrath Puri",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.601499,
+      "longitude": 77.082441
+    },
+    {
+      "id": "palam",
+      "name": "Palam",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.58891,
+      "longitude": 77.083076
+    },
+    {
+      "id": "sadar-bazaar-cantonment",
+      "name": "Sadar Bazaar Cantonment",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.577125,
+      "longitude": 77.11119
+    },
+    {
+      "id": "terminal-1-igi-airport",
+      "name": "Terminal 1 - IGI Airport",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "T1 IGI Airport"
+      ],
+      "latitude": 28.5653,
+      "longitude": 77.122381
+    },
+    {
+      "id": "shankar-vihar",
+      "name": "Shankar Vihar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.560775,
+      "longitude": 77.140488
+    },
+    {
+      "id": "vasant-vihar",
+      "name": "Vasant Vihar",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.557829,
+      "longitude": 77.16099
+    },
+    {
+      "id": "munirka",
+      "name": "Munirka",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.557898,
+      "longitude": 77.173985
+    },
+    {
+      "id": "r-k-puram",
+      "name": "R.K. Puram",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "RK Puram"
+      ],
+      "latitude": 28.550491,
+      "longitude": 77.184942
+    },
+    {
+      "id": "iit-delhi",
+      "name": "IIT Delhi",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.547199,
+      "longitude": 77.193817
+    },
+    {
+      "id": "panchsheel-park",
+      "name": "Panchsheel Park",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.542338,
+      "longitude": 77.220507
+    },
+    {
+      "id": "chirag-delhi",
+      "name": "Chirag Delhi",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.541183,
+      "longitude": 77.231221
+    },
+    {
+      "id": "greater-kailash",
+      "name": "Greater Kailash",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.541832,
+      "longitude": 77.238247
+    },
+    {
+      "id": "nehru-enclave",
+      "name": "Nehru Enclave",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.545849,
+      "longitude": 77.251171
+    },
+    {
+      "id": "okhla-nsic",
+      "name": "Okhla NSIC",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.55456,
+      "longitude": 77.26473
+    },
+    {
+      "id": "sukhdev-vihar",
+      "name": "Sukhdev Vihar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.55977,
+      "longitude": 77.275133
+    },
+    {
+      "id": "jamia-millia-islamia",
+      "name": "Jamia Millia Islamia",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.562883,
+      "longitude": 77.286231
+    },
+    {
+      "id": "okhla-vihar",
+      "name": "Okhla Vihar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.561285,
+      "longitude": 77.291912
+    },
+    {
+      "id": "jasola-vihar-shaheen-bagh",
+      "name": "Jasola Vihar Shaheen Bagh",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.545885,
+      "longitude": 77.296644
+    },
+    {
+      "id": "kalindi-kunj",
+      "name": "Kalindi Kunj",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.542813,
+      "longitude": 77.310174
+    },
+    {
+      "id": "okhla-bird-sanctuary",
+      "name": "Okhla Bird Sanctuary",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.552864,
+      "longitude": 77.321649
+    },
+    {
+      "id": "bhalaswa",
+      "name": "Bhalaswa",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.7372,
+      "longitude": 77.1636
+    },
+    {
+      "id": "haiderpur-village",
+      "name": "Haiderpur Village",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [
+        "North Pitampura"
+      ],
+      "latitude": 28.7185,
+      "longitude": 77.1445
+    },
+    {
+      "id": "uttari-pitampura-prashant-vihar",
+      "name": "Uttari Pitampura - Prashant Vihar",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [
+        "Prashant Vihar"
+      ],
+      "latitude": 28.71306,
+      "longitude": 77.13879
+    },
+    {
+      "id": "deepali-chowk",
+      "name": "Deepali Chowk",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.6989,
+      "longitude": 77.1228
+    },
+    {
+      "id": "nangli",
+      "name": "Nangli",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.617239,
+      "longitude": 77.0104
+    },
+    {
+      "id": "najafgarh",
+      "name": "Najafgarh",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.61255,
+      "longitude": 76.986508
+    },
+    {
+      "id": "dhansa-bus-stand",
+      "name": "Dhansa Bus Stand",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.61191,
+      "longitude": 76.97848
+    },
+    {
+      "id": "shivaji-stadium",
+      "name": "Shivaji Stadium",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.62877,
+      "longitude": 77.211412
+    },
+    {
+      "id": "dhaula-kuan",
+      "name": "Dhaula Kuan",
+      "isUnderground": false,
+      "city": "Delhi",
+      "aliases": [],
+      "latitude": 28.591853,
+      "longitude": 77.16169
+    },
+    {
+      "id": "delhi-aerocity",
+      "name": "Delhi Aerocity",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "Aerocity"
+      ],
+      "latitude": 28.54905,
+      "longitude": 77.12079
+    },
+    {
+      "id": "igi-airport-t3",
+      "name": "IGI Airport (T3)",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "Airport T3",
+        "IGI Airport"
+      ],
+      "latitude": 28.557096,
+      "longitude": 77.086738
+    },
+    {
+      "id": "yashobhoomi-dwarka-sector-25",
+      "name": "Yashobhoomi Dwarka Sector - 25",
+      "isUnderground": true,
+      "city": "Delhi",
+      "aliases": [
+        "Dwarka Sector 25"
+      ],
+      "latitude": 28.55212,
+      "longitude": 77.04347
+    },
+    {
+      "id": "noida-sector-51",
+      "name": "Noida Sector 51",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.585699,
+      "longitude": 77.375325
+    },
+    {
+      "id": "noida-sector-50",
+      "name": "Noida Sector 50",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.574474,
+      "longitude": 77.37827
+    },
+    {
+      "id": "noida-sector-76",
+      "name": "Noida Sector 76",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.565329,
+      "longitude": 77.379657
+    },
+    {
+      "id": "noida-sector-101",
+      "name": "Noida Sector 101",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.556125,
+      "longitude": 77.384938
+    },
+    {
+      "id": "noida-sector-81",
+      "name": "Noida Sector 81",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.549344,
+      "longitude": 77.389997
+    },
+    {
+      "id": "nsez",
+      "name": "NSEZ",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [
+        "Noida Special Economic Zone"
+      ],
+      "latitude": 28.532266,
+      "longitude": 77.394806
+    },
+    {
+      "id": "noida-sector-83",
+      "name": "Noida Sector 83",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.522267,
+      "longitude": 77.396434
+    },
+    {
+      "id": "noida-sector-137",
+      "name": "Noida Sector 137",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.510757,
+      "longitude": 77.403665
+    },
+    {
+      "id": "noida-sector-142",
+      "name": "Noida Sector 142",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.498953,
+      "longitude": 77.412863
+    },
+    {
+      "id": "noida-sector-143",
+      "name": "Noida Sector 143",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.494262,
+      "longitude": 77.422425
+    },
+    {
+      "id": "noida-sector-144",
+      "name": "Noida Sector 144",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.486334,
+      "longitude": 77.433022
+    },
+    {
+      "id": "noida-sector-145",
+      "name": "Noida Sector 145",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.479014,
+      "longitude": 77.442445
+    },
+    {
+      "id": "noida-sector-146",
+      "name": "Noida Sector 146",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.468764,
+      "longitude": 77.455185
+    },
+    {
+      "id": "noida-sector-147",
+      "name": "Noida Sector 147",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.459335,
+      "longitude": 77.466091
+    },
+    {
+      "id": "noida-sector-148",
+      "name": "Noida Sector 148",
+      "isUnderground": false,
+      "city": "Noida",
+      "aliases": [],
+      "latitude": 28.448011,
+      "longitude": 77.476659
+    },
+    {
+      "id": "knowledge-park-ii",
+      "name": "Knowledge Park II",
+      "isUnderground": false,
+      "city": "Greater Noida",
+      "aliases": [],
+      "latitude": 28.457,
+      "longitude": 77.500284
+    },
+    {
+      "id": "pari-chowk",
+      "name": "Pari Chowk",
+      "isUnderground": false,
+      "city": "Greater Noida",
+      "aliases": [],
+      "latitude": 28.463327,
+      "longitude": 77.508312
+    },
+    {
+      "id": "alpha-1",
+      "name": "Alpha 1",
+      "isUnderground": false,
+      "city": "Greater Noida",
+      "aliases": [],
+      "latitude": 28.470936,
+      "longitude": 77.512678
+    },
+    {
+      "id": "delta-1",
+      "name": "Delta 1",
+      "isUnderground": false,
+      "city": "Greater Noida",
+      "aliases": [],
+      "latitude": 28.478334,
+      "longitude": 77.525682
+    },
+    {
+      "id": "gnida-office",
+      "name": "GNIDA Office",
+      "isUnderground": false,
+      "city": "Greater Noida",
+      "aliases": [],
+      "latitude": 28.484658,
+      "longitude": 77.536483
+    },
+    {
+      "id": "depot-station",
+      "name": "Depot Station",
+      "isUnderground": false,
+      "city": "Greater Noida",
+      "aliases": [],
+      "latitude": 28.488802,
+      "longitude": 77.543937
+    },
+    {
+      "id": "sector-55-56",
+      "name": "Sector 55-56",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [],
+      "latitude": 28.42338,
+      "longitude": 77.105249
+    },
+    {
+      "id": "sector-54-chowk",
+      "name": "Sector 54 Chowk",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [],
+      "latitude": 28.432883,
+      "longitude": 77.10498
+    },
+    {
+      "id": "sector-53-54",
+      "name": "Sector 53-54",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [],
+      "latitude": 28.446382,
+      "longitude": 77.100431
+    },
+    {
+      "id": "sector-42-43",
+      "name": "Sector 42-43",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [],
+      "latitude": 28.457513,
+      "longitude": 77.096993
+    },
+    {
+      "id": "phase-1",
+      "name": "Phase 1",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [
+        "DLF Phase 1"
+      ],
+      "latitude": 28.471491,
+      "longitude": 77.093995
+    },
+    {
+      "id": "phase-2",
+      "name": "Phase 2",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [
+        "DLF Phase 2"
+      ],
+      "latitude": 28.4876,
+      "longitude": 77.0928
+    },
+    {
+      "id": "belvedere-towers",
+      "name": "Belvedere Towers",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [],
+      "latitude": 28.4918,
+      "longitude": 77.0882
+    },
+    {
+      "id": "cyber-city",
+      "name": "Cyber City",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [],
+      "latitude": 28.498034,
+      "longitude": 77.089253
+    },
+    {
+      "id": "moulsari-avenue",
+      "name": "Moulsari Avenue",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [],
+      "latitude": 28.500819,
+      "longitude": 77.094585
+    },
+    {
+      "id": "phase-3",
+      "name": "Phase 3",
+      "isUnderground": false,
+      "city": "Gurugram",
+      "aliases": [
+        "DLF Phase 3"
+      ],
+      "latitude": 28.493663,
+      "longitude": 77.093519
+    }
+  ],
+  "sequences": [
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 1,
+      "stationId": "shaheed-sthal-new-bus-adda",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 2,
+      "stationId": "hindon-river",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 3,
+      "stationId": "arthala",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 4,
+      "stationId": "mohan-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 5,
+      "stationId": "shyam-park",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 6,
+      "stationId": "major-mohit-sharma-rajendra-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 7,
+      "stationId": "raj-bagh",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 8,
+      "stationId": "shaheed-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 9,
+      "stationId": "dilshad-garden",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 10,
+      "stationId": "jhilmil",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 11,
+      "stationId": "mansarovar-park",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 12,
+      "stationId": "shahdara",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 13,
+      "stationId": "welcome",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 14,
+      "stationId": "seelampur",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 15,
+      "stationId": "shastri-park",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 16,
+      "stationId": "kashmere-gate",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 17,
+      "stationId": "tis-hazari",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 18,
+      "stationId": "pul-bangash",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 19,
+      "stationId": "pratap-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 20,
+      "stationId": "shastri-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 21,
+      "stationId": "inderlok",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 22,
+      "stationId": "kanhaiya-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 23,
+      "stationId": "keshav-puram",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 24,
+      "stationId": "netaji-subhash-place",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 25,
+      "stationId": "kohat-enclave",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 26,
+      "stationId": "madhuban-chowk",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 27,
+      "stationId": "rohini-east",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 28,
+      "stationId": "rohini-west",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "red",
+      "branchId": "main",
+      "branchLabel": "Shaheed Sthal – Rithala",
+      "sequenceOrder": 29,
+      "stationId": "rithala",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 1,
+      "stationId": "samaypur-badli",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 2,
+      "stationId": "rohini-sector-18-19",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 3,
+      "stationId": "haiderpur-badli-mor",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 4,
+      "stationId": "jahangirpuri",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 5,
+      "stationId": "adarsh-nagar",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 6,
+      "stationId": "azadpur",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 7,
+      "stationId": "model-town",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 8,
+      "stationId": "guru-tegh-bahadur-nagar",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 9,
+      "stationId": "vishwavidyalaya",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 10,
+      "stationId": "vidhan-sabha",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 11,
+      "stationId": "civil-lines",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 12,
+      "stationId": "kashmere-gate",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 13,
+      "stationId": "chandni-chowk",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 14,
+      "stationId": "chawri-bazar",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 15,
+      "stationId": "new-delhi",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 16,
+      "stationId": "rajiv-chowk",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 17,
+      "stationId": "patel-chowk",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 18,
+      "stationId": "central-secretariat",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 19,
+      "stationId": "udyog-bhawan",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 20,
+      "stationId": "lok-kalyan-marg",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 21,
+      "stationId": "jor-bagh",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 22,
+      "stationId": "dilli-haat-ina",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 23,
+      "stationId": "aiims",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 24,
+      "stationId": "green-park",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 25,
+      "stationId": "hauz-khas",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 26,
+      "stationId": "malviya-nagar",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 27,
+      "stationId": "saket",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 28,
+      "stationId": "qutab-minar",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 29,
+      "stationId": "chhatarpur",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 30,
+      "stationId": "sultanpur",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 31,
+      "stationId": "ghitorni",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 32,
+      "stationId": "arjan-garh",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 33,
+      "stationId": "guru-dronacharya",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 34,
+      "stationId": "sikanderpur",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 35,
+      "stationId": "mg-road",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 36,
+      "stationId": "iffco-chowk",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.3,
+      "isLoop": false
+    },
+    {
+      "lineId": "yellow",
+      "branchId": "main",
+      "branchLabel": "Samaypur Badli – Millennium City Centre Gurugram",
+      "sequenceOrder": 37,
+      "stationId": "millennium-city-centre-gurugram",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 1,
+      "stationId": "dwarka-sector-21",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 2,
+      "stationId": "dwarka-sector-8",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 3,
+      "stationId": "dwarka-sector-9",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 4,
+      "stationId": "dwarka-sector-10",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 5,
+      "stationId": "dwarka-sector-11",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 6,
+      "stationId": "dwarka-sector-12",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 7,
+      "stationId": "dwarka-sector-13",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 8,
+      "stationId": "dwarka-sector-14",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 9,
+      "stationId": "dwarka",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 10,
+      "stationId": "dwarka-mor",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 11,
+      "stationId": "nawada",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 12,
+      "stationId": "uttam-nagar-west",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 13,
+      "stationId": "uttam-nagar-east",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 14,
+      "stationId": "janakpuri-west",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 15,
+      "stationId": "janakpuri-east",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 16,
+      "stationId": "tilak-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 17,
+      "stationId": "subhash-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 18,
+      "stationId": "tagore-garden",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 19,
+      "stationId": "rajouri-garden",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 20,
+      "stationId": "ramesh-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 21,
+      "stationId": "moti-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 22,
+      "stationId": "kirti-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 23,
+      "stationId": "shadipur",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 24,
+      "stationId": "patel-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 25,
+      "stationId": "rajendra-place",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 26,
+      "stationId": "karol-bagh",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 27,
+      "stationId": "jhandewalan",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 28,
+      "stationId": "ramakrishna-ashram-marg",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 29,
+      "stationId": "rajiv-chowk",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 30,
+      "stationId": "barakhamba-road",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 31,
+      "stationId": "mandi-house",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 32,
+      "stationId": "supreme-court",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 33,
+      "stationId": "indraprastha",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 34,
+      "stationId": "yamuna-bank",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 35,
+      "stationId": "akshardham",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 36,
+      "stationId": "mayur-vihar-i",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 37,
+      "stationId": "mayur-vihar-extension",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 38,
+      "stationId": "new-ashok-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 39,
+      "stationId": "noida-sector-15",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 40,
+      "stationId": "noida-sector-16",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 41,
+      "stationId": "noida-sector-18",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 42,
+      "stationId": "botanical-garden",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 43,
+      "stationId": "noida-golf-course",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 44,
+      "stationId": "noida-city-centre",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 45,
+      "stationId": "noida-sector-34",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 46,
+      "stationId": "noida-sector-52",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 47,
+      "stationId": "noida-sector-61",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 48,
+      "stationId": "noida-sector-59",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 49,
+      "stationId": "noida-sector-62",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "main",
+      "branchLabel": "Dwarka Sector 21 – Noida Electronic City",
+      "sequenceOrder": 50,
+      "stationId": "noida-electronic-city",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "vaishali",
+      "branchLabel": "Yamuna Bank – Vaishali Branch",
+      "sequenceOrder": 1,
+      "stationId": "yamuna-bank",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "vaishali",
+      "branchLabel": "Yamuna Bank – Vaishali Branch",
+      "sequenceOrder": 2,
+      "stationId": "laxmi-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "vaishali",
+      "branchLabel": "Yamuna Bank – Vaishali Branch",
+      "sequenceOrder": 3,
+      "stationId": "nirman-vihar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "vaishali",
+      "branchLabel": "Yamuna Bank – Vaishali Branch",
+      "sequenceOrder": 4,
+      "stationId": "preet-vihar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "vaishali",
+      "branchLabel": "Yamuna Bank – Vaishali Branch",
+      "sequenceOrder": 5,
+      "stationId": "karkarduma",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "vaishali",
+      "branchLabel": "Yamuna Bank – Vaishali Branch",
+      "sequenceOrder": 6,
+      "stationId": "anand-vihar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "vaishali",
+      "branchLabel": "Yamuna Bank – Vaishali Branch",
+      "sequenceOrder": 7,
+      "stationId": "kaushambi",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.15,
+      "isLoop": false
+    },
+    {
+      "lineId": "blue",
+      "branchId": "vaishali",
+      "branchLabel": "Yamuna Bank – Vaishali Branch",
+      "sequenceOrder": 8,
+      "stationId": "vaishali",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 1,
+      "stationId": "inderlok",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 2,
+      "stationId": "ashok-park-main",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 3,
+      "stationId": "punjabi-bagh-west",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 4,
+      "stationId": "shivaji-park",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 5,
+      "stationId": "madipur",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 6,
+      "stationId": "paschim-vihar-east",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 7,
+      "stationId": "paschim-vihar-west",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 8,
+      "stationId": "peeragarhi",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 9,
+      "stationId": "udyog-nagar",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 10,
+      "stationId": "maharaja-surajmal-stadium",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 11,
+      "stationId": "nangloi",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 12,
+      "stationId": "nangloi-railway-station",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 13,
+      "stationId": "rajdhani-park",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 14,
+      "stationId": "mundka",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 15,
+      "stationId": "mundka-industrial-area",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 16,
+      "stationId": "ghevra",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 17,
+      "stationId": "tikri-kalan",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 18,
+      "stationId": "tikri-border",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 19,
+      "stationId": "pandit-shree-ram-sharma",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 20,
+      "stationId": "bahadurgarh-city",
+      "segmentMinutesToNext": 2.1,
+      "segmentKmToNext": 1.2,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "main",
+      "branchLabel": "Inderlok – Brigadier Hoshiar Singh",
+      "sequenceOrder": 21,
+      "stationId": "brigadier-hoshiar-singh",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "kirti-nagar",
+      "branchLabel": "Kirti Nagar – Ashok Park Main Branch",
+      "sequenceOrder": 1,
+      "stationId": "kirti-nagar",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 1,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "kirti-nagar",
+      "branchLabel": "Kirti Nagar – Ashok Park Main Branch",
+      "sequenceOrder": 2,
+      "stationId": "satguru-ram-singh-marg",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 1,
+      "isLoop": false
+    },
+    {
+      "lineId": "green",
+      "branchId": "kirti-nagar",
+      "branchLabel": "Kirti Nagar – Ashok Park Main Branch",
+      "sequenceOrder": 3,
+      "stationId": "ashok-park-main",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 1,
+      "stationId": "kashmere-gate",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 2,
+      "stationId": "lal-quila",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 3,
+      "stationId": "jama-masjid",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 4,
+      "stationId": "delhi-gate",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 5,
+      "stationId": "ito",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 6,
+      "stationId": "mandi-house",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 7,
+      "stationId": "janpath",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 8,
+      "stationId": "central-secretariat",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 9,
+      "stationId": "khan-market",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 10,
+      "stationId": "jawaharlal-nehru-stadium",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 11,
+      "stationId": "jangpura",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 12,
+      "stationId": "lajpat-nagar",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 13,
+      "stationId": "moolchand",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 14,
+      "stationId": "kailash-colony",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 15,
+      "stationId": "nehru-place",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 16,
+      "stationId": "kalkaji-mandir",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 17,
+      "stationId": "govind-puri",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 18,
+      "stationId": "harkesh-nagar-okhla",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 19,
+      "stationId": "jasola-apollo",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 20,
+      "stationId": "sarita-vihar",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 21,
+      "stationId": "mohan-estate",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 22,
+      "stationId": "tughlakabad-station",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 23,
+      "stationId": "badarpur-border",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 24,
+      "stationId": "sarai",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 25,
+      "stationId": "nhpc-chowk",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 26,
+      "stationId": "mewla-maharajpur",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 27,
+      "stationId": "sector-28-faridabad",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 28,
+      "stationId": "badkal-mor",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 29,
+      "stationId": "old-faridabad",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 30,
+      "stationId": "neelam-chowk-ajronda",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 31,
+      "stationId": "bata-chowk",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 32,
+      "stationId": "escorts-mujesar",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 33,
+      "stationId": "sant-surdas-sihi",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "violet",
+      "branchId": "main",
+      "branchLabel": "Kashmere Gate – Raja Nahar Singh",
+      "sequenceOrder": 34,
+      "stationId": "raja-nahar-singh",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 1,
+      "stationId": "majlis-park",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 2,
+      "stationId": "azadpur",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 3,
+      "stationId": "shalimar-bagh",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 4,
+      "stationId": "netaji-subhash-place",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 5,
+      "stationId": "shakurpur",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 6,
+      "stationId": "punjabi-bagh-west",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 7,
+      "stationId": "esi-basaidarapur",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 8,
+      "stationId": "rajouri-garden",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 9,
+      "stationId": "mayapuri",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 10,
+      "stationId": "naraina-vihar",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 11,
+      "stationId": "delhi-cantt",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 12,
+      "stationId": "durgabai-deshmukh-south-campus",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 13,
+      "stationId": "sir-vishweshwaraiah-moti-bagh",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 14,
+      "stationId": "bhikaji-cama-place",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 15,
+      "stationId": "sarojini-nagar",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 16,
+      "stationId": "dilli-haat-ina",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 17,
+      "stationId": "south-extension",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 18,
+      "stationId": "lajpat-nagar",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 19,
+      "stationId": "vinobapuri",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 20,
+      "stationId": "ashram",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 21,
+      "stationId": "sarai-kale-khan-nizamuddin",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 22,
+      "stationId": "mayur-vihar-i",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 23,
+      "stationId": "mayur-vihar-pocket-i",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 24,
+      "stationId": "trilokpuri-sanjay-lake",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 25,
+      "stationId": "east-vinod-nagar-mayur-vihar-ii",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 26,
+      "stationId": "mandawali-west-vinod-nagar",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 27,
+      "stationId": "ip-extension",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 28,
+      "stationId": "anand-vihar",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 29,
+      "stationId": "karkarduma",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 30,
+      "stationId": "karkarduma-court",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 31,
+      "stationId": "krishna-nagar",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 32,
+      "stationId": "east-azad-nagar",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 33,
+      "stationId": "welcome",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 34,
+      "stationId": "jaffrabad",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "main",
+      "branchLabel": "Majlis Park – Maujpur-Babarpur (Ring Corridor)",
+      "sequenceOrder": 35,
+      "stationId": "maujpur-babarpur",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "ring-north",
+      "branchLabel": "Maujpur-Babarpur – Majlis Park (North Ring Link)",
+      "sequenceOrder": 1,
+      "stationId": "maujpur-babarpur",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "ring-north",
+      "branchLabel": "Maujpur-Babarpur – Majlis Park (North Ring Link)",
+      "sequenceOrder": 2,
+      "stationId": "yamuna-vihar",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "ring-north",
+      "branchLabel": "Maujpur-Babarpur – Majlis Park (North Ring Link)",
+      "sequenceOrder": 3,
+      "stationId": "bhajanpura",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "ring-north",
+      "branchLabel": "Maujpur-Babarpur – Majlis Park (North Ring Link)",
+      "sequenceOrder": 4,
+      "stationId": "khajuri-khas",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "ring-north",
+      "branchLabel": "Maujpur-Babarpur – Majlis Park (North Ring Link)",
+      "sequenceOrder": 5,
+      "stationId": "nanaksar-sonia-vihar",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "ring-north",
+      "branchLabel": "Maujpur-Babarpur – Majlis Park (North Ring Link)",
+      "sequenceOrder": 6,
+      "stationId": "jagatpur-wazirabad",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "ring-north",
+      "branchLabel": "Maujpur-Babarpur – Majlis Park (North Ring Link)",
+      "sequenceOrder": 7,
+      "stationId": "jharoda-majra",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "ring-north",
+      "branchLabel": "Maujpur-Babarpur – Majlis Park (North Ring Link)",
+      "sequenceOrder": 8,
+      "stationId": "burari",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "ring-north",
+      "branchLabel": "Maujpur-Babarpur – Majlis Park (North Ring Link)",
+      "sequenceOrder": 9,
+      "stationId": "majlis-park",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "shiv-vihar",
+      "branchLabel": "Maujpur-Babarpur – Shiv Vihar Spur",
+      "sequenceOrder": 1,
+      "stationId": "maujpur-babarpur",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 1,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "shiv-vihar",
+      "branchLabel": "Maujpur-Babarpur – Shiv Vihar Spur",
+      "sequenceOrder": 2,
+      "stationId": "gokulpuri",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 1,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "shiv-vihar",
+      "branchLabel": "Maujpur-Babarpur – Shiv Vihar Spur",
+      "sequenceOrder": 3,
+      "stationId": "johri-enclave",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 1,
+      "isLoop": false
+    },
+    {
+      "lineId": "pink",
+      "branchId": "shiv-vihar",
+      "branchLabel": "Maujpur-Babarpur – Shiv Vihar Spur",
+      "sequenceOrder": 4,
+      "stationId": "shiv-vihar",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 1,
+      "stationId": "krishna-park-extension",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 2,
+      "stationId": "janakpuri-west",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 3,
+      "stationId": "dabri-mor-janakpuri-south",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 4,
+      "stationId": "dashrath-puri",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 5,
+      "stationId": "palam",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 6,
+      "stationId": "sadar-bazaar-cantonment",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 7,
+      "stationId": "terminal-1-igi-airport",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 8,
+      "stationId": "shankar-vihar",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 9,
+      "stationId": "vasant-vihar",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 10,
+      "stationId": "munirka",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 11,
+      "stationId": "r-k-puram",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 12,
+      "stationId": "iit-delhi",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 13,
+      "stationId": "hauz-khas",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 14,
+      "stationId": "panchsheel-park",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 15,
+      "stationId": "chirag-delhi",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 16,
+      "stationId": "greater-kailash",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 17,
+      "stationId": "nehru-enclave",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 18,
+      "stationId": "kalkaji-mandir",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 19,
+      "stationId": "okhla-nsic",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 20,
+      "stationId": "sukhdev-vihar",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 21,
+      "stationId": "jamia-millia-islamia",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 22,
+      "stationId": "okhla-vihar",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 23,
+      "stationId": "jasola-vihar-shaheen-bagh",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 24,
+      "stationId": "kalindi-kunj",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 25,
+      "stationId": "okhla-bird-sanctuary",
+      "segmentMinutesToNext": 2.2,
+      "segmentKmToNext": 1.45,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "main",
+      "branchLabel": "Krishna Park Extension – Botanical Garden",
+      "sequenceOrder": 26,
+      "stationId": "botanical-garden",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "north-phase4",
+      "branchLabel": "Majlis Park – Deepali Chowk (Phase 4 North Section)",
+      "sequenceOrder": 1,
+      "stationId": "majlis-park",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.5,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "north-phase4",
+      "branchLabel": "Majlis Park – Deepali Chowk (Phase 4 North Section)",
+      "sequenceOrder": 2,
+      "stationId": "bhalaswa",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.5,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "north-phase4",
+      "branchLabel": "Majlis Park – Deepali Chowk (Phase 4 North Section)",
+      "sequenceOrder": 3,
+      "stationId": "haiderpur-badli-mor",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.5,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "north-phase4",
+      "branchLabel": "Majlis Park – Deepali Chowk (Phase 4 North Section)",
+      "sequenceOrder": 4,
+      "stationId": "haiderpur-village",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.5,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "north-phase4",
+      "branchLabel": "Majlis Park – Deepali Chowk (Phase 4 North Section)",
+      "sequenceOrder": 5,
+      "stationId": "uttari-pitampura-prashant-vihar",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.5,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "north-phase4",
+      "branchLabel": "Majlis Park – Deepali Chowk (Phase 4 North Section)",
+      "sequenceOrder": 6,
+      "stationId": "madhuban-chowk",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.5,
+      "isLoop": false
+    },
+    {
+      "lineId": "magenta",
+      "branchId": "north-phase4",
+      "branchLabel": "Majlis Park – Deepali Chowk (Phase 4 North Section)",
+      "sequenceOrder": 7,
+      "stationId": "deepali-chowk",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "grey",
+      "branchId": "main",
+      "branchLabel": "Dwarka – Dhansa Bus Stand",
+      "sequenceOrder": 1,
+      "stationId": "dwarka",
+      "segmentMinutesToNext": 2.4,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "grey",
+      "branchId": "main",
+      "branchLabel": "Dwarka – Dhansa Bus Stand",
+      "sequenceOrder": 2,
+      "stationId": "nangli",
+      "segmentMinutesToNext": 2.4,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "grey",
+      "branchId": "main",
+      "branchLabel": "Dwarka – Dhansa Bus Stand",
+      "sequenceOrder": 3,
+      "stationId": "najafgarh",
+      "segmentMinutesToNext": 2.4,
+      "segmentKmToNext": 1.35,
+      "isLoop": false
+    },
+    {
+      "lineId": "grey",
+      "branchId": "main",
+      "branchLabel": "Dwarka – Dhansa Bus Stand",
+      "sequenceOrder": 4,
+      "stationId": "dhansa-bus-stand",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "airport",
+      "branchId": "main",
+      "branchLabel": "New Delhi – Yashobhoomi Dwarka Sector 25",
+      "sequenceOrder": 1,
+      "stationId": "new-delhi",
+      "segmentMinutesToNext": 3.4,
+      "segmentKmToNext": 3.8,
+      "isLoop": false
+    },
+    {
+      "lineId": "airport",
+      "branchId": "main",
+      "branchLabel": "New Delhi – Yashobhoomi Dwarka Sector 25",
+      "sequenceOrder": 2,
+      "stationId": "shivaji-stadium",
+      "segmentMinutesToNext": 3.4,
+      "segmentKmToNext": 3.8,
+      "isLoop": false
+    },
+    {
+      "lineId": "airport",
+      "branchId": "main",
+      "branchLabel": "New Delhi – Yashobhoomi Dwarka Sector 25",
+      "sequenceOrder": 3,
+      "stationId": "dhaula-kuan",
+      "segmentMinutesToNext": 3.4,
+      "segmentKmToNext": 3.8,
+      "isLoop": false
+    },
+    {
+      "lineId": "airport",
+      "branchId": "main",
+      "branchLabel": "New Delhi – Yashobhoomi Dwarka Sector 25",
+      "sequenceOrder": 4,
+      "stationId": "delhi-aerocity",
+      "segmentMinutesToNext": 3.4,
+      "segmentKmToNext": 3.8,
+      "isLoop": false
+    },
+    {
+      "lineId": "airport",
+      "branchId": "main",
+      "branchLabel": "New Delhi – Yashobhoomi Dwarka Sector 25",
+      "sequenceOrder": 5,
+      "stationId": "igi-airport-t3",
+      "segmentMinutesToNext": 3.4,
+      "segmentKmToNext": 3.8,
+      "isLoop": false
+    },
+    {
+      "lineId": "airport",
+      "branchId": "main",
+      "branchLabel": "New Delhi – Yashobhoomi Dwarka Sector 25",
+      "sequenceOrder": 6,
+      "stationId": "dwarka-sector-21",
+      "segmentMinutesToNext": 3.4,
+      "segmentKmToNext": 3.8,
+      "isLoop": false
+    },
+    {
+      "lineId": "airport",
+      "branchId": "main",
+      "branchLabel": "New Delhi – Yashobhoomi Dwarka Sector 25",
+      "sequenceOrder": 7,
+      "stationId": "yashobhoomi-dwarka-sector-25",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 1,
+      "stationId": "noida-sector-51",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 2,
+      "stationId": "noida-sector-50",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 3,
+      "stationId": "noida-sector-76",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 4,
+      "stationId": "noida-sector-101",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 5,
+      "stationId": "noida-sector-81",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 6,
+      "stationId": "nsez",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 7,
+      "stationId": "noida-sector-83",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 8,
+      "stationId": "noida-sector-137",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 9,
+      "stationId": "noida-sector-142",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 10,
+      "stationId": "noida-sector-143",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 11,
+      "stationId": "noida-sector-144",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 12,
+      "stationId": "noida-sector-145",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 13,
+      "stationId": "noida-sector-146",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 14,
+      "stationId": "noida-sector-147",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 15,
+      "stationId": "noida-sector-148",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 16,
+      "stationId": "knowledge-park-ii",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 17,
+      "stationId": "pari-chowk",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 18,
+      "stationId": "alpha-1",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 19,
+      "stationId": "delta-1",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 20,
+      "stationId": "gnida-office",
+      "segmentMinutesToNext": 2.3,
+      "segmentKmToNext": 1.4,
+      "isLoop": false
+    },
+    {
+      "lineId": "aqua",
+      "branchId": "main",
+      "branchLabel": "Noida Sector 51 – Depot Station",
+      "sequenceOrder": 21,
+      "stationId": "depot-station",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "rapid",
+      "branchId": "main",
+      "branchLabel": "Sector 55-56 – Sikanderpur",
+      "sequenceOrder": 1,
+      "stationId": "sector-55-56",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 0.95,
+      "isLoop": false
+    },
+    {
+      "lineId": "rapid",
+      "branchId": "main",
+      "branchLabel": "Sector 55-56 – Sikanderpur",
+      "sequenceOrder": 2,
+      "stationId": "sector-54-chowk",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 0.95,
+      "isLoop": false
+    },
+    {
+      "lineId": "rapid",
+      "branchId": "main",
+      "branchLabel": "Sector 55-56 – Sikanderpur",
+      "sequenceOrder": 3,
+      "stationId": "sector-53-54",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 0.95,
+      "isLoop": false
+    },
+    {
+      "lineId": "rapid",
+      "branchId": "main",
+      "branchLabel": "Sector 55-56 – Sikanderpur",
+      "sequenceOrder": 4,
+      "stationId": "sector-42-43",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 0.95,
+      "isLoop": false
+    },
+    {
+      "lineId": "rapid",
+      "branchId": "main",
+      "branchLabel": "Sector 55-56 – Sikanderpur",
+      "sequenceOrder": 5,
+      "stationId": "phase-1",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 0.95,
+      "isLoop": false
+    },
+    {
+      "lineId": "rapid",
+      "branchId": "main",
+      "branchLabel": "Sector 55-56 – Sikanderpur",
+      "sequenceOrder": 6,
+      "stationId": "sikanderpur",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": false
+    },
+    {
+      "lineId": "rapid",
+      "branchId": "cyber-loop",
+      "branchLabel": "Cyber City Loop (Sikanderpur → Cyber City → Sikanderpur)",
+      "sequenceOrder": 1,
+      "stationId": "sikanderpur",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 0.9,
+      "isLoop": true
+    },
+    {
+      "lineId": "rapid",
+      "branchId": "cyber-loop",
+      "branchLabel": "Cyber City Loop (Sikanderpur → Cyber City → Sikanderpur)",
+      "sequenceOrder": 2,
+      "stationId": "phase-2",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 0.9,
+      "isLoop": true
+    },
+    {
+      "lineId": "rapid",
+      "branchId": "cyber-loop",
+      "branchLabel": "Cyber City Loop (Sikanderpur → Cyber City → Sikanderpur)",
+      "sequenceOrder": 3,
+      "stationId": "belvedere-towers",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 0.9,
+      "isLoop": true
+    },
+    {
+      "lineId": "rapid",
+      "branchId": "cyber-loop",
+      "branchLabel": "Cyber City Loop (Sikanderpur → Cyber City → Sikanderpur)",
+      "sequenceOrder": 4,
+      "stationId": "cyber-city",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 0.9,
+      "isLoop": true
+    },
+    {
+      "lineId": "rapid",
+      "branchId": "cyber-loop",
+      "branchLabel": "Cyber City Loop (Sikanderpur → Cyber City → Sikanderpur)",
+      "sequenceOrder": 5,
+      "stationId": "moulsari-avenue",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 0.9,
+      "isLoop": true
+    },
+    {
+      "lineId": "rapid",
+      "branchId": "cyber-loop",
+      "branchLabel": "Cyber City Loop (Sikanderpur → Cyber City → Sikanderpur)",
+      "sequenceOrder": 6,
+      "stationId": "phase-3",
+      "segmentMinutesToNext": 2,
+      "segmentKmToNext": 0.9,
+      "isLoop": true
+    },
+    {
+      "lineId": "rapid",
+      "branchId": "cyber-loop",
+      "branchLabel": "Cyber City Loop (Sikanderpur → Cyber City → Sikanderpur)",
+      "sequenceOrder": 7,
+      "stationId": "sikanderpur",
+      "segmentMinutesToNext": 0,
+      "segmentKmToNext": 0,
+      "isLoop": true
+    }
+  ],
+  "interchanges": [
+    {
+      "fromStationId": "kashmere-gate",
+      "fromLineId": "red",
+      "toStationId": "kashmere-gate",
+      "toLineId": "yellow",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Kashmere Gate concourse to change from Red Line to Yellow Line."
+    },
+    {
+      "fromStationId": "kashmere-gate",
+      "fromLineId": "yellow",
+      "toStationId": "kashmere-gate",
+      "toLineId": "red",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Kashmere Gate concourse to change from Yellow Line to Red Line."
+    },
+    {
+      "fromStationId": "kashmere-gate",
+      "fromLineId": "red",
+      "toStationId": "kashmere-gate",
+      "toLineId": "violet",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Kashmere Gate concourse to change from Red Line to Violet Line."
+    },
+    {
+      "fromStationId": "kashmere-gate",
+      "fromLineId": "violet",
+      "toStationId": "kashmere-gate",
+      "toLineId": "red",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Kashmere Gate concourse to change from Violet Line to Red Line."
+    },
+    {
+      "fromStationId": "kashmere-gate",
+      "fromLineId": "yellow",
+      "toStationId": "kashmere-gate",
+      "toLineId": "violet",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Kashmere Gate concourse to change from Yellow Line to Violet Line."
+    },
+    {
+      "fromStationId": "kashmere-gate",
+      "fromLineId": "violet",
+      "toStationId": "kashmere-gate",
+      "toLineId": "yellow",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Kashmere Gate concourse to change from Violet Line to Yellow Line."
+    },
+    {
+      "fromStationId": "welcome",
+      "fromLineId": "red",
+      "toStationId": "welcome",
+      "toLineId": "pink",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Welcome concourse to change from Red Line to Pink Line."
+    },
+    {
+      "fromStationId": "welcome",
+      "fromLineId": "pink",
+      "toStationId": "welcome",
+      "toLineId": "red",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Welcome concourse to change from Pink Line to Red Line."
+    },
+    {
+      "fromStationId": "inderlok",
+      "fromLineId": "red",
+      "toStationId": "inderlok",
+      "toLineId": "green",
+      "walkMinutes": 3.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Inderlok concourse to change from Red Line to Green Line."
+    },
+    {
+      "fromStationId": "inderlok",
+      "fromLineId": "green",
+      "toStationId": "inderlok",
+      "toLineId": "red",
+      "walkMinutes": 3.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Inderlok concourse to change from Green Line to Red Line."
+    },
+    {
+      "fromStationId": "netaji-subhash-place",
+      "fromLineId": "red",
+      "toStationId": "netaji-subhash-place",
+      "toLineId": "pink",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Netaji Subhash Place concourse to change from Red Line to Pink Line."
+    },
+    {
+      "fromStationId": "netaji-subhash-place",
+      "fromLineId": "pink",
+      "toStationId": "netaji-subhash-place",
+      "toLineId": "red",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Netaji Subhash Place concourse to change from Pink Line to Red Line."
+    },
+    {
+      "fromStationId": "madhuban-chowk",
+      "fromLineId": "red",
+      "toStationId": "madhuban-chowk",
+      "toLineId": "magenta",
+      "walkMinutes": 5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Madhuban Chowk concourse to change from Red Line to Magenta Line."
+    },
+    {
+      "fromStationId": "madhuban-chowk",
+      "fromLineId": "magenta",
+      "toStationId": "madhuban-chowk",
+      "toLineId": "red",
+      "walkMinutes": 5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Madhuban Chowk concourse to change from Magenta Line to Red Line."
+    },
+    {
+      "fromStationId": "azadpur",
+      "fromLineId": "yellow",
+      "toStationId": "azadpur",
+      "toLineId": "pink",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Azadpur concourse to change from Yellow Line to Pink Line."
+    },
+    {
+      "fromStationId": "azadpur",
+      "fromLineId": "pink",
+      "toStationId": "azadpur",
+      "toLineId": "yellow",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Azadpur concourse to change from Pink Line to Yellow Line."
+    },
+    {
+      "fromStationId": "haiderpur-badli-mor",
+      "fromLineId": "yellow",
+      "toStationId": "haiderpur-badli-mor",
+      "toLineId": "magenta",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Haiderpur Badli Mor concourse to change from Yellow Line to Magenta Line."
+    },
+    {
+      "fromStationId": "haiderpur-badli-mor",
+      "fromLineId": "magenta",
+      "toStationId": "haiderpur-badli-mor",
+      "toLineId": "yellow",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Haiderpur Badli Mor concourse to change from Magenta Line to Yellow Line."
+    },
+    {
+      "fromStationId": "new-delhi",
+      "fromLineId": "yellow",
+      "toStationId": "new-delhi",
+      "toLineId": "airport",
+      "walkMinutes": 5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside New Delhi concourse to change from Yellow Line to Airport Express Line."
+    },
+    {
+      "fromStationId": "new-delhi",
+      "fromLineId": "airport",
+      "toStationId": "new-delhi",
+      "toLineId": "yellow",
+      "walkMinutes": 5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside New Delhi concourse to change from Airport Express Line to Yellow Line."
+    },
+    {
+      "fromStationId": "rajiv-chowk",
+      "fromLineId": "yellow",
+      "toStationId": "rajiv-chowk",
+      "toLineId": "blue",
+      "walkMinutes": 3.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Rajiv Chowk concourse to change from Yellow Line to Blue Line."
+    },
+    {
+      "fromStationId": "rajiv-chowk",
+      "fromLineId": "blue",
+      "toStationId": "rajiv-chowk",
+      "toLineId": "yellow",
+      "walkMinutes": 3.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Rajiv Chowk concourse to change from Blue Line to Yellow Line."
+    },
+    {
+      "fromStationId": "central-secretariat",
+      "fromLineId": "yellow",
+      "toStationId": "central-secretariat",
+      "toLineId": "violet",
+      "walkMinutes": 3,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Central Secretariat concourse to change from Yellow Line to Violet Line."
+    },
+    {
+      "fromStationId": "central-secretariat",
+      "fromLineId": "violet",
+      "toStationId": "central-secretariat",
+      "toLineId": "yellow",
+      "walkMinutes": 3,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Central Secretariat concourse to change from Violet Line to Yellow Line."
+    },
+    {
+      "fromStationId": "dilli-haat-ina",
+      "fromLineId": "yellow",
+      "toStationId": "dilli-haat-ina",
+      "toLineId": "pink",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Dilli Haat - INA concourse to change from Yellow Line to Pink Line."
+    },
+    {
+      "fromStationId": "dilli-haat-ina",
+      "fromLineId": "pink",
+      "toStationId": "dilli-haat-ina",
+      "toLineId": "yellow",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Dilli Haat - INA concourse to change from Pink Line to Yellow Line."
+    },
+    {
+      "fromStationId": "hauz-khas",
+      "fromLineId": "yellow",
+      "toStationId": "hauz-khas",
+      "toLineId": "magenta",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Hauz Khas concourse to change from Yellow Line to Magenta Line."
+    },
+    {
+      "fromStationId": "hauz-khas",
+      "fromLineId": "magenta",
+      "toStationId": "hauz-khas",
+      "toLineId": "yellow",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Hauz Khas concourse to change from Magenta Line to Yellow Line."
+    },
+    {
+      "fromStationId": "dwarka-sector-21",
+      "fromLineId": "blue",
+      "toStationId": "dwarka-sector-21",
+      "toLineId": "airport",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Dwarka Sector 21 concourse to change from Blue Line to Airport Express Line."
+    },
+    {
+      "fromStationId": "dwarka-sector-21",
+      "fromLineId": "airport",
+      "toStationId": "dwarka-sector-21",
+      "toLineId": "blue",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Dwarka Sector 21 concourse to change from Airport Express Line to Blue Line."
+    },
+    {
+      "fromStationId": "dwarka",
+      "fromLineId": "blue",
+      "toStationId": "dwarka",
+      "toLineId": "grey",
+      "walkMinutes": 3.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Dwarka concourse to change from Blue Line to Grey Line."
+    },
+    {
+      "fromStationId": "dwarka",
+      "fromLineId": "grey",
+      "toStationId": "dwarka",
+      "toLineId": "blue",
+      "walkMinutes": 3.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Dwarka concourse to change from Grey Line to Blue Line."
+    },
+    {
+      "fromStationId": "janakpuri-west",
+      "fromLineId": "blue",
+      "toStationId": "janakpuri-west",
+      "toLineId": "magenta",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Janakpuri West concourse to change from Blue Line to Magenta Line."
+    },
+    {
+      "fromStationId": "janakpuri-west",
+      "fromLineId": "magenta",
+      "toStationId": "janakpuri-west",
+      "toLineId": "blue",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Janakpuri West concourse to change from Magenta Line to Blue Line."
+    },
+    {
+      "fromStationId": "rajouri-garden",
+      "fromLineId": "blue",
+      "toStationId": "rajouri-garden",
+      "toLineId": "pink",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Rajouri Garden concourse to change from Blue Line to Pink Line."
+    },
+    {
+      "fromStationId": "rajouri-garden",
+      "fromLineId": "pink",
+      "toStationId": "rajouri-garden",
+      "toLineId": "blue",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Rajouri Garden concourse to change from Pink Line to Blue Line."
+    },
+    {
+      "fromStationId": "kirti-nagar",
+      "fromLineId": "blue",
+      "toStationId": "kirti-nagar",
+      "toLineId": "green",
+      "walkMinutes": 3.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Kirti Nagar concourse to change from Blue Line to Green Line."
+    },
+    {
+      "fromStationId": "kirti-nagar",
+      "fromLineId": "green",
+      "toStationId": "kirti-nagar",
+      "toLineId": "blue",
+      "walkMinutes": 3.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Kirti Nagar concourse to change from Green Line to Blue Line."
+    },
+    {
+      "fromStationId": "mandi-house",
+      "fromLineId": "blue",
+      "toStationId": "mandi-house",
+      "toLineId": "violet",
+      "walkMinutes": 3.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Mandi House concourse to change from Blue Line to Violet Line."
+    },
+    {
+      "fromStationId": "mandi-house",
+      "fromLineId": "violet",
+      "toStationId": "mandi-house",
+      "toLineId": "blue",
+      "walkMinutes": 3.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Mandi House concourse to change from Violet Line to Blue Line."
+    },
+    {
+      "fromStationId": "mayur-vihar-i",
+      "fromLineId": "blue",
+      "toStationId": "mayur-vihar-i",
+      "toLineId": "pink",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Mayur Vihar-I concourse to change from Blue Line to Pink Line."
+    },
+    {
+      "fromStationId": "mayur-vihar-i",
+      "fromLineId": "pink",
+      "toStationId": "mayur-vihar-i",
+      "toLineId": "blue",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Mayur Vihar-I concourse to change from Pink Line to Blue Line."
+    },
+    {
+      "fromStationId": "botanical-garden",
+      "fromLineId": "blue",
+      "toStationId": "botanical-garden",
+      "toLineId": "magenta",
+      "walkMinutes": 3.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Botanical Garden concourse to change from Blue Line to Magenta Line."
+    },
+    {
+      "fromStationId": "botanical-garden",
+      "fromLineId": "magenta",
+      "toStationId": "botanical-garden",
+      "toLineId": "blue",
+      "walkMinutes": 3.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Botanical Garden concourse to change from Magenta Line to Blue Line."
+    },
+    {
+      "fromStationId": "karkarduma",
+      "fromLineId": "blue",
+      "toStationId": "karkarduma",
+      "toLineId": "pink",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Karkarduma concourse to change from Blue Line to Pink Line."
+    },
+    {
+      "fromStationId": "karkarduma",
+      "fromLineId": "pink",
+      "toStationId": "karkarduma",
+      "toLineId": "blue",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Karkarduma concourse to change from Pink Line to Blue Line."
+    },
+    {
+      "fromStationId": "anand-vihar",
+      "fromLineId": "blue",
+      "toStationId": "anand-vihar",
+      "toLineId": "pink",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Anand Vihar concourse to change from Blue Line to Pink Line."
+    },
+    {
+      "fromStationId": "anand-vihar",
+      "fromLineId": "pink",
+      "toStationId": "anand-vihar",
+      "toLineId": "blue",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Anand Vihar concourse to change from Pink Line to Blue Line."
+    },
+    {
+      "fromStationId": "punjabi-bagh-west",
+      "fromLineId": "green",
+      "toStationId": "punjabi-bagh-west",
+      "toLineId": "pink",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Punjabi Bagh West concourse to change from Green Line to Pink Line."
+    },
+    {
+      "fromStationId": "punjabi-bagh-west",
+      "fromLineId": "pink",
+      "toStationId": "punjabi-bagh-west",
+      "toLineId": "green",
+      "walkMinutes": 4.5,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Punjabi Bagh West concourse to change from Pink Line to Green Line."
+    },
+    {
+      "fromStationId": "lajpat-nagar",
+      "fromLineId": "violet",
+      "toStationId": "lajpat-nagar",
+      "toLineId": "pink",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Lajpat Nagar concourse to change from Violet Line to Pink Line."
+    },
+    {
+      "fromStationId": "lajpat-nagar",
+      "fromLineId": "pink",
+      "toStationId": "lajpat-nagar",
+      "toLineId": "violet",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Lajpat Nagar concourse to change from Pink Line to Violet Line."
+    },
+    {
+      "fromStationId": "kalkaji-mandir",
+      "fromLineId": "violet",
+      "toStationId": "kalkaji-mandir",
+      "toLineId": "magenta",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Kalkaji Mandir concourse to change from Violet Line to Magenta Line."
+    },
+    {
+      "fromStationId": "kalkaji-mandir",
+      "fromLineId": "magenta",
+      "toStationId": "kalkaji-mandir",
+      "toLineId": "violet",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Kalkaji Mandir concourse to change from Magenta Line to Violet Line."
+    },
+    {
+      "fromStationId": "majlis-park",
+      "fromLineId": "pink",
+      "toStationId": "majlis-park",
+      "toLineId": "magenta",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Majlis Park concourse to change from Pink Line to Magenta Line."
+    },
+    {
+      "fromStationId": "majlis-park",
+      "fromLineId": "magenta",
+      "toStationId": "majlis-park",
+      "toLineId": "pink",
+      "walkMinutes": 4,
+      "transferType": "paid_concourse",
+      "instructions": "Follow signs inside Majlis Park concourse to change from Magenta Line to Pink Line."
+    },
+    {
+      "fromStationId": "sikanderpur",
+      "fromLineId": "yellow",
+      "toStationId": "sikanderpur",
+      "toLineId": "rapid",
+      "walkMinutes": 4.5,
+      "transferType": "cross_network_walk",
+      "instructions": "Exit DMRC Yellow Line paid area and walk via the connecting concourse to Rapid Metro Gurugram Sikanderpur station (separate Rapid Metro token/smart card required)."
+    },
+    {
+      "fromStationId": "sikanderpur",
+      "fromLineId": "rapid",
+      "toStationId": "sikanderpur",
+      "toLineId": "yellow",
+      "walkMinutes": 4.5,
+      "transferType": "cross_network_walk",
+      "instructions": "Exit Rapid Metro Sikanderpur station via the connecting concourse to DMRC Yellow Line."
+    },
+    {
+      "fromStationId": "noida-sector-52",
+      "fromLineId": "blue",
+      "toStationId": "noida-sector-51",
+      "toLineId": "aqua",
+      "walkMinutes": 6,
+      "transferType": "cross_network_walk",
+      "instructions": "Exit Noida Sector 52 (Blue Line) and take the ~300m dedicated pedestrian walkway to Noida Sector 51 (NMRC Aqua Line). Separate Aqua Line ticket/card required."
+    },
+    {
+      "fromStationId": "noida-sector-51",
+      "fromLineId": "aqua",
+      "toStationId": "noida-sector-52",
+      "toLineId": "blue",
+      "walkMinutes": 6,
+      "transferType": "cross_network_walk",
+      "instructions": "Exit Noida Sector 51 (Aqua Line) and take the ~300m dedicated pedestrian walkway to Noida Sector 52 (DMRC Blue Line). Separate DMRC ticket/card required."
+    },
+    {
+      "fromStationId": "dhaula-kuan",
+      "fromLineId": "airport",
+      "toStationId": "durgabai-deshmukh-south-campus",
+      "toLineId": "pink",
+      "walkMinutes": 8,
+      "transferType": "skywalk_paid_exit",
+      "instructions": "Exit Dhaula Kuan (Airport Express) and walk via the 1.2 km covered travelator skywalk to Durgabai Deshmukh South Campus (Pink Line)."
+    },
+    {
+      "fromStationId": "durgabai-deshmukh-south-campus",
+      "fromLineId": "pink",
+      "toStationId": "dhaula-kuan",
+      "toLineId": "airport",
+      "walkMinutes": 8,
+      "transferType": "skywalk_paid_exit",
+      "instructions": "Exit Durgabai Deshmukh South Campus (Pink Line) and walk via the 1.2 km covered travelator skywalk to Dhaula Kuan (Airport Express)."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Metro Reminder — Delhi NCR",
+  "short_name": "Metro Reminder",
+  "description": "Smart destination wake-up and station arrival alerts for Delhi Metro, Noida Aqua Line, and Rapid Metro Gurugram.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070914",
+  "theme_color": "#080B18",
+  "categories": ["travel", "navigation", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/metro-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
