@@ -5,7 +5,7 @@
 
 ---
 
-<img src="https://cdn.dribbble.com/userupload/21998753/file/original-15b7278c2ce24b4af1322df65db1eace.jpg?resize=800x600&vertical=center" height="250" width="500"></img> 
+<img src="https://cdn.dribbble.com/userupload/21998753/file/original-15b7278c2ce24b4af1322df65db1eace.jpg?resize=800x600&vertical=center" height="250" width="900"></img> 
 
 ## 💡 What is Metro Mitra?
 
